@@ -23,6 +23,8 @@ def function(x, y):
         return True
     else:
         return False
+
+
 print(function("pale", "ple"))
 print(function("pales", "pale"))
 print(function("pale", "bale"))
