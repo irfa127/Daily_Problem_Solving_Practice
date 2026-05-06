@@ -1,0 +1,19 @@
+def function(x):
+    new = []
+    y = None
+    temp = []
+    result = []
+
+    for i in range(0, len(x), +1):
+        if type(x[i]) == int:
+            y = [x[i]]
+        else:
+            result.append(x[i])
+    result.insert(0, y)
+    for k in range(0, len(result)):
+        for j in range(0, len(result[k]), +1):
+            temp.append(result[k][j])
+    print(temp)
+
+
+function([1, [2, 3], [4, 5]])

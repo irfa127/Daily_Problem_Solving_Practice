@@ -1,17 +1,15 @@
 def finding(reverse):
     k = 3
     x = ""
-    y = ""
     output = ""
     # print(x)
-    for i in range(0, len(reverse), 3):
+    for i in range(0, len(reverse), k):
         if i % 2 != 0:
-            x = reverse[i : i + 3]
+            x = reverse[i : i + k]
         if i % 2 == 0:
-            x = reverse[i : i + 3][::-1]
+            x = reverse[i : i + k][::-1]
         output += x
     print(output)
-
-
 finding("abcdefghijkl")
-# output = cba def ihg jkl
+finding("Irfana")
+# output = cba def ihg jkl frI ana
